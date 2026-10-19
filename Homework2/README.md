@@ -44,7 +44,7 @@ Circuitul constă dintr-o singură buclă închisă alimentată de o sursă de t
 | **Cădere tensiune $V_{R2}$** | $1.49\text{ V}$ | $1.50\text{ V}$ | Diferență neglijabilă |
 | **Putere $P_{R1}, P_{R2}$** | $10.1\text{ mW}$ | $\approx 10.2\text{ mW}$ | În marja de toleranță |
 
-* **Fișier export Falstad:** `series_circuit.txt`
+* **Fișier export Falstad:** `ex1.txt`
 
 ---
 
@@ -93,7 +93,7 @@ O rețea conectată la o sursă de tensiune de $9\text{ V}$ DC cu două ramuri p
 | **Putere $P_{R1}$** | $104.2\text{ mW}$ | $104.6\text{ mW}$ | Sub limita de $0.25\text{ W}$ a unui rezistor standard |
 | **Putere $P_{R2}$** | $49.0\text{ mW}$ | $49.2\text{ mW}$ | Sub limita de $0.25\text{ W}$ a unui rezistor standard |
 
-* **Fișier export Falstad:** `parallel_circuit.txt`
+* **Fișier export Falstad:** `ex2.txt`
 
 ---
 
@@ -133,8 +133,8 @@ Un circuit de temporizare RC alimentat de la o sursă continuă de $12\text{ V}$
 * **Explicația diferenței:** Formula teoretică ideală ia în calcul o descărcare asimptotică simplă către $0\text{ V}$. În circuitul real și simulat, LED-ul este un element neliniar ce are o tensiune de deschidere ($V_F \approx 1.8\text{ V} - 2.0\text{ V}$), ceea ce încetinește ușor curba de descărcare pe măsură ce tensiunea scade spre valoarea de prag.
 
 * **Fișiere export Falstad:**
-  * `rc_series.txt`
-  * `rc_parallel.txt`
+  * `ex3_serie.txt`
+  * `ex3_paralel.txt`
 
 ---
 
@@ -143,11 +143,8 @@ Un circuit de temporizare RC alimentat de la o sursă continuă de $12\text{ V}$
 ### Descrierea și Funcționarea Circuitului
 Pentru realizarea bonusului au fost utilizate doar componente de același tip cu cele folosite anterior (condensatoare, comutator și rezistoare), transformând circuitul RC într-un sistem cu **două viteze de fade-out selectabile direct**.
 
-În circuit a fost adăugat un comutator simplu (SPST toggle switch) conectat în serie cu al doilea condensator ($C_2 = 100\,\mu\text{F}$), în timp ce primul condensator ($C_1 = 100\,\mu\text{F}$) rămâne conectat permanent:
-
-* **Modul Rapid (Comutator DESCHIS):** Doar condensatorul $C_1$ este activ în circuit ($C_{\text{echivalent}} = 100\,\mu\text{F}$). Energia stocată este mai mică, astfel încât LED-ul se stinge rapid după eliberarea butonului.
-* **Modul Lent (Comutator ÎNCHIS):** Ambele condensatoare sunt conectate în paralel ($C_{\text{echivalent}} = 200\,\mu\text{F}$). Cantitatea de sarcină electrică stocată se dublează, permițând LED-ului să rămână aprins și să se stingă de două ori mai lent.
+In circuit a ramas un singur condensator, iar rezistorului conectat cu condensatorul (R1) i s-a adaugat un alt rezistor (R2) in paralel, care este legat in serie de un switch. Cand switch-ul este inchis rezistoarele sunt in paralel si rezistenta este mai mica, facand ca lumina becului sa stinga mai repede. Cand switch-ul este deschis, ramane doar rezistenta R1 facand ca lumina sa se stinga mai incet.
 
 Această modificare permite utilizatorului să comute oricând între o stingere scurtă și una lungă fără a fi nevoie de recablarea circuitului.
 
-* **Fișier export Falstad:** `bonus_circuit.txt`
+* **Fișier export Falstad:** `bonus.txt`
