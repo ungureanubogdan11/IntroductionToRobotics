@@ -6,6 +6,8 @@ Acest depozit conține proiectarea, calculele teoretice, măsurătorile din simu
 
 ## 1. Circuit Serie (5 V DC)
 
+<img width="1112" height="620" alt="image" src="https://github.com/user-attachments/assets/0249660b-48bf-4d4f-9113-6d7d175ff1ff" />
+
 ### Descrierea Circuitului
 Circuitul constă dintr-o singură buclă închisă alimentată de o sursă de tensiune continuă de $5\text{ V}$, două rezistoare legate în serie pentru limitarea curentului și un LED roșu standard ($V_{\text{LED}} \approx 2.0\text{ V}$).
 
@@ -49,6 +51,8 @@ Circuitul constă dintr-o singură buclă închisă alimentată de o sursă de t
 ---
 
 ## 2. Circuit Paralel (9 V DC)
+
+<img width="1108" height="734" alt="image" src="https://github.com/user-attachments/assets/4f726ce2-4311-46cd-867f-155707b675c3" />
 
 ### Descrierea Circuitului
 O rețea conectată la o sursă de tensiune de $9\text{ V}$ DC cu două ramuri paralele independente. Fiecare ramură conține un LED și un rezistor propriu de limitare a curentului, având curenți diferiți în intervalul $5 - 20\text{ mA}$.
@@ -108,6 +112,10 @@ Un circuit de temporizare RC alimentat de la o sursă continuă de $12\text{ V}$
 ### Calcule Teoretice
 
 #### A. Configurația în Serie
+
+<img width="764" height="744" alt="image" src="https://github.com/user-attachments/assets/240a91c0-1a08-43ee-bacc-bf53c725c66d" />
+
+
 * **Capacitatea echivalentă ($C_e$):**
   $$C_e = \frac{C_1 \cdot C_2}{C_1 + C_2} = \frac{100\,\mu\text{F} \times 100\,\mu\text{F}}{200\,\mu\text{F}} = \frac{10000}{200} = \mathbf{50\,\mu\text{F}}$$
 * **Constanta de timp ($\tau$):**
@@ -116,6 +124,10 @@ Un circuit de temporizare RC alimentat de la o sursă continuă de $12\text{ V}$
   $$t_{\text{descărcare}} = \tau \cdot \ln\left(\frac{12}{6}\right) = 5\text{ ms} \cdot \ln(2) \approx \mathbf{3.46\text{ ms}}$$
 
 #### B. Configurația în Paralel
+
+<img width="808" height="762" alt="image" src="https://github.com/user-attachments/assets/8e8ffaf7-054d-4e30-9a64-b15627646366" />
+
+
 * **Capacitatea echivalentă ($C_e$):**
   $$C_e = C_1 + C_2 = 100\,\mu\text{F} + 100\,\mu\text{F} = \mathbf{200\,\mu\text{F}}$$
 * **Constanta de timp ($\tau$):**
@@ -139,6 +151,9 @@ Un circuit de temporizare RC alimentat de la o sursă continuă de $12\text{ V}$
 ---
 
 ## 4. Secțiunea Bonus: Regulator Dinamic al Vitezei de Stingere (Selector de Capacitate)
+
+<img width="920" height="754" alt="image" src="https://github.com/user-attachments/assets/afcb3734-7eb0-45a7-bfb6-c868537e4e53" />
+
 
 ### Descrierea și Funcționarea Circuitului
 Pentru realizarea bonusului au fost utilizate doar componente de același tip cu cele folosite anterior (condensatoare, comutator și rezistoare), transformând circuitul RC într-un sistem cu **două viteze de fade-out selectabile direct**.
