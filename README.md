@@ -2,4 +2,4 @@
 
 Teme curs facultativ Sisteme Embedded FMI UNIBUC
 
-link-uri teme: [Open Folder](./Homework2)
+link-uri teme: [Homework 2](./Homework2)
