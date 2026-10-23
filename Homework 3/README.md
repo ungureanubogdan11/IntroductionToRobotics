@@ -4,6 +4,10 @@
 This project simulates an industrial ventilation control panel using an ESP32 board. The user controls the simulated fan speed by rotating a potentiometer knob. An external LED acts as the fan, scaling its brightness according to the chosen setting. A multi-color RGB LED visually reflects the operating status, while a passive buzzer emits an alert when entering high-speed operation. An on-board heartbeat LED verifies that the microcontroller is continuously functioning.
 
 ## Hardware Connections and Circuit Details
+
+<img width="1536" height="2048" alt="image" src="https://github.com/user-attachments/assets/c2b4c61c-25b0-4ac0-8c02-0580b52eaede" />
+
+
 The ESP32 microcontroller is placed directly on the breadboard and connected to all peripheral components using jumper wires and current-limiting resistors.
 
 The built-in LED on GPIO2 acts as the system heartbeat.
@@ -39,4 +43,4 @@ The implementation uses an exponential moving average formula that updates on ev
 ## Video Demonstration
 The link to the video demonstration showing the assembled breadboard, potentiometer adjustment, RGB threshold changes, buzzer alert, and serial output can be accessed below.
 
-Video Link: [Insert your demonstration video link here]
+Video Link: https://youtu.be/8nQimVdCiaA?si=SfS_IBOlK4FS9xMD
