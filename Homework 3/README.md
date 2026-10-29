@@ -7,6 +7,7 @@ This project simulates an industrial ventilation control panel using an ESP32 bo
 
 <img width="1536" height="2048" alt="image" src="https://github.com/user-attachments/assets/c2b4c61c-25b0-4ac0-8c02-0580b52eaede" />
 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/f00a7828-79c0-4a70-a4d3-cf8ff43f649c" />
 
 The ESP32 microcontroller is placed directly on the breadboard and connected to all peripheral components using jumper wires and current-limiting resistors.
 
