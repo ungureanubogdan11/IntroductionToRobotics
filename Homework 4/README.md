@@ -2,6 +2,11 @@
 
 ## System Architecture and Circuit Implementation
 
+<img width="1536" height="2048" alt="image" src="https://github.com/user-attachments/assets/146e5d33-3285-4ab7-82f0-4a1c8e84a942" />
+
+<img width="1536" height="2048" alt="image" src="https://github.com/user-attachments/assets/c65324a6-1443-4378-987a-c8519a894b58" />
+
+
 The physical system is constructed around the ESP32-WROOM-38 microcontroller development platform operating at a logic voltage level of 3.3V. Hardware input capture is assigned to GPIO 21, configured with an internal pull-up resistor to maintain a default HIGH logic state. Actuation occurs when an external push-button grounds GPIO 21, creating a transition to a LOW logic state.
 
 Visual indication is separated into diagnostic heartbeat monitoring and primary illumination control. The onboard light-emitting diode situated on GPIO 2 provides system health telemetry. High-power output control is routed through GPIO 18, which drives an external red light-emitting diode via a current-limiting resistor connected to common ground. Power distribution rails on the solderless breadboard are tied directly to the 3.3V and GND pins of the ESP32 development module.
@@ -33,3 +38,7 @@ Combining falling-edge external interrupts with software debouncing introduces a
 Telemetry collection is implemented to quantify mechanical contact noise and validate software filtering performance. Two independent global counters track input events: count_interrupts increments upon every hardware ISR execution, while count_valid_presses increments only when a debounced press condition is fully validated.
 
 A diagnostic output handler, print_counter_difference, evaluates system runtime and outputs accumulated counts to the Serial Monitor at 115200 baud every 2000 milliseconds. Comparing raw interrupt counts against validated press counts yields an empirical ratio illustrating the exact mechanical bounce profile of the switch and proving the effectiveness of the state machine noise rejection filters.
+
+## Video Demonsration:
+
+https://youtu.be/YPBoojul_AQ?si=phPhGr78ceJkKwI3
