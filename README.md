@@ -12,3 +12,6 @@ Link-uri teme:
 
 
 [Homework 4](<./Homework 4>)
+
+
+[Homework 5](<./Homework 5>)
