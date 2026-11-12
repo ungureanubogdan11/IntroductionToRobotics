@@ -103,7 +103,8 @@ Open the project in PlatformIO, build and upload it to the ESP32, then open the 
 
 ## Circuit schematic
 
-soon
+<img width="1536" height="2048" alt="image" src="https://github.com/user-attachments/assets/a049514d-e726-4009-900c-727deeff45df" />
+
 
 ## Video demonstration
 
