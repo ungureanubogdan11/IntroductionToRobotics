@@ -88,12 +88,23 @@ Open the project in PlatformIO, build and upload it to the ESP32, then open the 
 
 ## Project photos
 
-<!-- Add photos of the assembled circuit here. -->
+
+
+<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/7ed5b165-c881-43a9-844b-3973fe4d47a0" />
+
+
+<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/840c4373-7bc6-43a5-ac06-8285b9ee9254" />
+
+
+<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/be160111-d633-440f-85a6-a2fdff4b5bae" />
+
+
+
 
 ## Circuit schematic
 
-<!-- Add the circuit schematic or wiring diagram here. -->
+soon
 
 ## Video demonstration
 
-<!-- Add the video link here. Show the assembled circuit, target, countdown, stopped value, serial error, reset, and leading-zero suppression. -->
+https://youtu.be/vdiYciFW5hE?si=98qhmdJftLCMsJNV
