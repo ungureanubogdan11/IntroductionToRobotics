@@ -71,14 +71,11 @@ Open the folder containing `platformio.ini` in VS Code with PlatformIO. Select t
 
 ## Photos and circuit schematic
 
-| Item | Material to include |
-|---|---|
-| Assembled circuit | A photo showing the ESP32, floor controls, indicators, display and buzzer |
-| Circuit schematic | A labeled wiring diagram showing the GPIOs, resistors, supply, common ground and display polarity |
-| Demonstration video | A recording of startup and a journey, including a second request made during travel and the corresponding serial logs |
+<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/1ef4f106-6d14-48a2-a873-84ee5c82ab77" />
 
-**Hardware test status.** The buttons, indicator LEDs and buzzer operated during testing. The digit responded to floor changes, but all segments sometimes remained lit after arrival. Correct floor indication after arrival still requires verification.
+<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/fa01bd61-05e0-42bb-9039-429494247f6d" />
 
-## Acknowledgment
+<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/8757c551-6173-4bf0-b36a-57cc1e20e75a" />
 
-ChatGPT assisted with firmware development, circuit troubleshooting and preparation of this README.
+## Video Demonstration
+ 
