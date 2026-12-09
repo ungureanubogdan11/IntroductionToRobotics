@@ -111,16 +111,18 @@ The circuit connects an ESP32 development board to a 16x2 HD44780 LCD (in 4-bit 
 
 ## Photos
 
-<!-- Replace with actual photos of your breadboard setup and LCD screens -->
-![Setup Photo 1](./media/setup_1.jpg)
-![Gameplay Photo](./media/gameplay.jpg)
+<img width="768" height="1024" alt="image" src="https://github.com/user-attachments/assets/523dcee4-3668-46e8-b999-b58002541460" />
+
+<img width="768" height="1024" alt="image" src="https://github.com/user-attachments/assets/ee37fc07-30d7-4e04-bdb1-f2df8f0cfffb" />
+
+<img width="768" height="1024" alt="image" src="https://github.com/user-attachments/assets/982557b4-ac20-43ac-981a-df094c572ed7" />
 
 ---
 
 ## Schematic
 
-<!-- Replace with your Fritzing / KiCad / Tinkercad schematic image -->
-![Circuit Schematic](./media/schematic.png)
+<img width="1190" height="856" alt="image" src="https://github.com/user-attachments/assets/16082da8-137d-4e0e-b5e5-a6f277eee33a" />
+
 
 ---
 
