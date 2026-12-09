@@ -4,22 +4,18 @@
 
 **Firefly Catcher** is an interactive embedded game built on an **ESP32** using the **ESP-IDF** framework (PlatformIO). Players control a virtual net on a 16x2 LCD to catch fireflies spawning across a 2x10 playfield. Instead of standard directional buttons, the net is controlled through physical sensors: an **ultrasonic distance sensor** moves the net horizontally based on hand distance, and a **photoresistor (LDR)** switches the net vertically between the top and bottom rows based on light level. A **joystick** handles menu navigation, and a **passive buzzer** provides real-time, non-blocking audio feedback.
 
-## Game Design
+**Gameplay.** Multiple fireflies spawn at random unoccupied tiles across a 2×10 playfield (columns 1–10, rows 0–1). Each catch earns one point and clears that firefly from the board. In **Timed** mode, the goal is to catch as many fireflies as possible in 30 seconds; fireflies spawn every 1.5 seconds and disappear if not caught within 5 seconds on **Easy** or 2.5 seconds on **Hard**. In **Endless** mode, fireflies never disappear on their own—they spawn every 1.1 seconds on **Easy** or every 0.7 seconds on **Hard**, and the round ends when all 20 playfield tiles are full. The ESP32 stores a separate best score for each mode in non-volatile storage (NVS) so both records survive a power cycle.
 
-**Concept.** Firefly Catcher grew out of the idea of putting a sensor on each side of the LCD and using both hands to reach a particular square. The player will steer a net across a field of eight spots to catch a blinking firefly.
+**Controls.** Moving a hand closer to or farther from the HC-SR04 ultrasonic sensor (2–12 cm) moves the net horizontally across columns 1 through 10, smoothed with a 3-sample median filter and a 0.4 cm hysteresis deadband to prevent jitter. Uncovering the photoresistor selects the top row (row 0), and shading it selects the bottom row (row 1). Holding the net over a firefly for 500 ms completes a catch; moving off the tile resets the catch timer. Menu navigation uses the joystick: pressing the button on the Home screen opens mode selection, pushing Up/Down highlights an option, a short press confirms the mode and advances to difficulty selection (Easy/Hard) followed by a 3-second countdown, and a long press (≥ 1 second) on the mode selection screen opens the High Scores screen (press again to return). After a round, pressing the button on the Game Over screen returns to the Home screen.
 
-**Gameplay.** Each catch earns one point and moves the firefly to a different spot. In **Timed** mode, the goal is to catch as many as possible in 30 seconds. In **Endless** mode, each firefly stays visible for a limited time. A missed firefly costs one of three lives. Every five catches, the next fireflies get a little quicker, down to a minimum time set during playtesting. The round ends when time runs out or the last life is lost. The ESP32 will keep a separate best score for each mode in non-volatile storage so both records survive a power cycle.
+**Feedback.** The LCD uses three custom 5×8 characters: a firefly, an empty net, and a solid block when the net overlaps a firefly while catching. The buzzer plays non-blocking LEDC audio feedback: a short blip when moving through menus, a two-note chime on button presses, a three-note rising arpeggio on each catch, and a high warning beep during the final 3 seconds of Timed mode or repeating every 600 ms when 17 or more fireflies are on the board in Endless mode. No external seven-segment display is used—the right side of the 16×2 LCD serves as the live HUD, showing the current score at `(14, 0)` and either seconds remaining (Timed) or active firefly count (Endless) at `(14, 1)`.
 
-**Controls.** Moving the left palm away from the HC-SR04 moves the net from left to right through columns 2, 6, 10, and 14. Shading the photoresistor with the right hand selects the bottom row, and uncovering it selects the top row. Holding the net over the firefly for about a quarter of a second completes a catch. On the start screen, a short button press switches modes and a long press starts the selected mode. After a round, a press returns to mode selection.
-
-**Feedback.** The firefly will alternate between bright and dim custom characters. On a catch, the net snaps shut and the buzzer plays a rising chirp. In Endless mode, an escaping firefly triggers a low buzz and a brief lives-remaining message. The ending screen shows the round score and the best score for that mode. An optional four-digit seven-segment display could show seconds remaining in Timed mode and lives remaining in Endless mode, so the player can check either at a glance. Without it, the start screen will explain the time limit, and a short sound will mark the final five seconds.
-
-**Screen layout.** Each line inside the border represents 16 LCD cells. Here the net (`U`) is in column 2 of the bottom row and the firefly (`*`) is in column 14 of the top row. Both symbols will use custom characters on the LCD.
+**Screen layout.** Each line inside the border represents 16 LCD cells. Columns 1–10 form the playfield, and columns 14–15 display the HUD. Below, the net (`U`) is in column 1 of the bottom row, fireflies (`*`) are in columns 3, 6, and 10, the score (`12`) is at `(14, 0)`, and the timer or firefly count (`24`) is at `(14, 1)`.
 
 ```text
 +----------------+
-|             *  |
-| U              |
+|   *      *   12|
+| U    *       24|
 +----------------+
 ```
 
