@@ -18,3 +18,6 @@ Link-uri teme:
 
 
 [Homework 6](<./Homework 6>)
+
+
+[Homework 7](<./Homework 7>)
